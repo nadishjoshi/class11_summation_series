@@ -1,0 +1,35 @@
+#a) 1+x+x2+x3+x4+. ..........xn
+
+def sum_of_series(x, n):
+    result = 0
+    for i in range(n + 1):
+        result += x**i
+    return result
+
+x = int(input("Enter the value of x: "))
+n = int(input("Enter the value of n: "))
+print("Sum of the series:", sum_of_series(x, n))
+
+"""Output
+
+Enter the value of x: 5
+Enter the value of n: 10
+Sum of the series: 12207031"""
+
+#b) 1-x+x2-x3+x4 .................................xn
+
+def sum_of_series(x, n):
+    result = 0
+    for i in range(n + 1):
+        result += (-1)**i * x**i
+    return result
+
+x = int(input("Enter the value of x: "))
+n = int(input("Enter the value of n: "))
+print("Sum of the series:", sum_of_series(x, n))
+
+"""Output
+
+Enter the value of x: 5
+Enter the value of n: 10
+Sum of the series: 8138021"""
